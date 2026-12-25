@@ -26,9 +26,9 @@ Environment variables (set in the Hostinger dashboard):
 | `GEMINI_API_KEY` | server only |
 
 Custom domain: add it to the website in hPanel, enable SSL, then in Supabase under
-Authentication > URL Configuration set the Site URL and add `https://<domain>/dashboard`
-as a redirect URL.
+Authentication > URL Configuration set the Site URL and add `https://<domain>/dashboard` and `https://<domain>/reset-password`
+as redirect URLs.
 
 ## Not built yet
 - Payment confirmation (a Stripe webhook that updates `profiles.plan`)
-- Password reset and billing page
+
